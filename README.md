@@ -1,20 +1,28 @@
 # Designwhich Design System
 
-A reusable web starter, interactive examples, and a Codex skill based on the Designwhich.works Project Design Standard.
+A dependency-free web starter for designers and developers building with plain HTML, CSS, and JavaScript. It includes shared design tokens, reusable components, and examples you can inspect and adapt.
 
-- [Try the web library](https://designwhich.works/guidelines/try/demo/index.html)
-- [Download the web starter ZIP](https://designwhich.works/guidelines/downloads/designwhich-web-library.zip)
-- [Download the Handoff starter ZIP](https://designwhich.works/guidelines/downloads/designwhich-handoff-starter.zip)
-- [Download the Codex skill ZIP](https://designwhich.works/guidelines/downloads/designwhich-design-system-skill.zip)
-- [Explore the portfolio component reference](https://designwhich.works/guidelines/#guidelines/components/topics)
+[Download the web starter ZIP](https://designwhich.works/guidelines/downloads/designwhich-web-library.zip) · [Try the component workbench](https://designwhich.works/guidelines/try/demo/index.html)
 
-## Try it locally
+## See the system in use
 
-Unzip the web starter and open `demo/index.html`. The demo's CSS and JavaScript are local files and require no server or build tool.
+![Handoff review queue with a featured checkout receipt review, status counts, search, and a list of handoffs](docs/assets/handoff-review-queue.jpg)
 
-## Start from a complete review flow
+*Handoff’s review queue, captured from the starter. The queue shows what needs review, the detail page keeps evidence beside the decision, and the history records the outcome. The screens use the same tokens and components.*
 
-[Handoff](handoff/README.md) brings the components together in a review queue, a release detail page, and review history. The Handoff download includes the example source and the shared styles.
+## Run the starter
+
+1. [Download the ZIP](https://designwhich.works/guidelines/downloads/designwhich-web-library.zip) and extract it.
+2. Open `demo/index.html` in your browser to try the components and copy example markup. The workbench runs directly from the extracted files.
+3. To run the Handoff example shown above, open a terminal in the extracted `designwhich-design-system` folder and start a local server:
+
+   ```sh
+   python3 -m http.server 4195 --bind 127.0.0.1
+   ```
+
+   Open [localhost:4195/handoff/](http://localhost:4195/handoff/). Handoff uses JavaScript modules and runs over HTTP.
+
+Start with **Checkout receipt** in the review queue. Open the evidence, try recording a review decision, and check **History**. The records are sample data, and review decisions are saved in the current browser. To adapt the example, start with `handoff/catalog.js`, which holds the sample releases and evidence. See the [Handoff setup guide](handoff/README.md) or [download just the Handoff starter](https://designwhich.works/guidelines/downloads/designwhich-handoff-starter.zip).
 
 ## Use it in a project
 
@@ -41,11 +49,11 @@ import 'designwhich-design-system/interactions.js'
 </main>
 ```
 
-The starter includes tokens, buttons and links, navigation, cards, glass surfaces, callouts, badges, field and status styles, disclosures, dialogs, tables, and media frames. The workbench lets you try buttons, forms, dialogs, surfaces, and AI review, then copy the markup for the current example. It also shows live color tokens in both appearances. The portfolio reference documents additional site-specific components and their source files.
+The starter includes tokens, buttons and links, navigation, cards, glass surfaces, callouts, badges, field and status styles, disclosures, dialogs, tables, and media frames. The workbench lets you try buttons, forms, dialogs, surfaces, and AI review, then copy the markup for the current example. It also shows live color tokens in both appearances. The [portfolio component reference](https://designwhich.works/guidelines/#guidelines/components/topics) documents additional site-specific components and their source files.
 
 ## Use the Codex skill
 
-Download and unzip the skill. Copy the entire `designwhich-design-system` skill folder into your Codex skills directory, `~/.codex/skills` by default. Then invoke `$designwhich-design-system` when planning, building, or reviewing a project. The skill includes an offline copy of the Project Design Standard and component reference.
+[Download the skill ZIP](https://designwhich.works/guidelines/downloads/designwhich-design-system-skill.zip) and unzip it. Copy the entire `designwhich-design-system` skill folder into your Codex skills directory, `~/.codex/skills` by default. Then invoke `$designwhich-design-system` when planning, building, or reviewing a project. The skill includes an offline copy of the Project Design Standard and component reference.
 
 ## Sources
 
