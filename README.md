@@ -51,6 +51,11 @@ import 'designwhich-design-system/interactions.js'
 
 The starter includes tokens, buttons and links, navigation, cards, glass surfaces, callouts, badges, field and status styles, disclosures, dialogs, tables, and media frames. The workbench lets you try buttons, forms, dialogs, surfaces, and AI review, then copy the markup for the current example. It also shows live color tokens in both appearances. The [portfolio component reference](https://designwhich.works/guidelines/#guidelines/components/topics) documents additional site-specific components and their source files.
 
+## Fork or contribute
+
+- **Adapt it for your own project.** [Fork this repo](https://github.com/Parthawe/designwhich-design-system/fork), clone your fork, and follow [Run the starter](#run-the-starter). If you’re starting from Handoff, replace the sample releases in `handoff/catalog.js` first.
+- **Improve the starter.** A concrete place to begin is [showing how to give the starter a different accent color](https://github.com/Parthawe/designwhich-design-system/issues/1). The [contribution guide](CONTRIBUTING.md) covers local setup, where changes belong, and what to include in a pull request.
+
 ## Use the Codex skill
 
 [Download the skill ZIP](https://designwhich.works/guidelines/downloads/designwhich-design-system-skill.zip) and unzip it. Copy the entire `designwhich-design-system` skill folder into your Codex skills directory, `~/.codex/skills` by default. Then invoke `$designwhich-design-system` when planning, building, or reviewing a project. The skill includes an offline copy of the Project Design Standard and component reference.
