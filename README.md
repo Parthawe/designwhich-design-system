@@ -51,6 +51,45 @@ import 'designwhich-design-system/interactions.js'
 
 The starter includes tokens, buttons and links, navigation, cards, glass surfaces, callouts, badges, field and status styles, disclosures, dialogs, tables, and media frames. The workbench lets you try buttons, forms, dialogs, surfaces, and AI review, then copy the markup for the current example. It also shows live color tokens in both appearances. The [portfolio component reference](https://designwhich.works/guidelines/#guidelines/components/topics) documents additional site-specific components and their source files.
 
+## Give the starter a different accent color
+
+Load a project stylesheet **after** the starter stylesheets and override the accent tokens there. Do not edit the starter's token file: a later stylesheet wins at the same specificity, so your accent survives starter updates.
+
+```html
+<link rel="stylesheet" href="src/tokens.css">
+<link rel="stylesheet" href="src/components.css">
+<!-- Your project stylesheet loads last: -->
+<link rel="stylesheet" href="project.css">
+```
+
+```css
+/* project.css — a purple accent */
+:root {
+  --project-accent: #6d28d9;
+  --project-on-accent: #ffffff;
+  --project-focus: #6d28d9;
+}
+
+[data-theme="dark"] {
+  --project-accent: #c4b5fd;
+  --project-on-accent: #2e1065;
+  --project-focus: #c4b5fd;
+}
+```
+
+Set all three tokens together: `--project-accent` is the filled accent color, `--project-on-accent` is the text/icon color that sits on it, and `--project-focus` is the focus ring. In dark mode, use a lighter accent with a dark `--project-on-accent` so filled controls stay readable.
+
+Contrast for this example (WCAG relative luminance):
+
+| Pair | Ratio |
+| --- | --- |
+| Light: `#ffffff` on `#6d28d9` | about 7.1:1 |
+| Light: focus `#6d28d9` on canvas `#fafaf8` | about 6.8:1 |
+| Dark: `#2e1065` on `#c4b5fd` | about 8.4:1 |
+| Dark: focus `#c4b5fd` on canvas `#181818` | about 9.7:1 |
+
+All four clear WCAG AA for normal text (4.5:1) and for focus indicators (3:1). When you pick your own accent, check the same four pairs.
+
 ## Fork or contribute
 
 - **Adapt it for your own project.** [Fork this repo](https://github.com/Parthawe/designwhich-design-system/fork), clone your fork, and follow [Run the starter](#run-the-starter). If you’re starting from Handoff, replace the sample releases in `handoff/catalog.js` first.
